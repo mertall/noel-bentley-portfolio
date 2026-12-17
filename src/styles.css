@@ -1,16 +1,20 @@
 :root {
-  --paper: #f3efe6;
-  --paper-deep: #e7dfd1;
-  --raised: #fbf8f2;
-  --ink: #1c1915;
-  --muted: #4e463f;
-  --oxblood: #7c2f26;
-  --line: #ddd2c3;
-  --dark: #1c1915;
-  --dark-text: #f6f0e6;
-  --dark-muted: #d2c4b2;
-  --slot: #f4ebdd;
-  --slot-line: #b89a78;
+  --paper: #fbf6f0;
+  --paper-deep: #f3ebe2;
+  --raised: #fffcf8;
+  --ink: #1a211c;
+  --muted: #3e4a43;
+  --sage: #245c45;
+  --sage-deep: #1e4f3c;
+  --apricot: #d4894a;
+  --apricot-deep: #a85122;
+  --apricot-soft: #f3c7a2;
+  --line: #e4ddd4;
+  --dark: #1c3329;
+  --dark-text: #fbf6f0;
+  --dark-muted: #d7cbbc;
+  --slot: #f8efe4;
+  --slot-line: #c4895a;
   --serif: "Fraunces Variable", Fraunces, "Iowan Old Style", Palatino, "Palatino Linotype", serif;
   --sans: "Source Sans 3 Variable", "Source Sans 3", "Segoe UI", sans-serif;
   --wrap: min(1120px, calc(100% - 2.5rem));
@@ -34,8 +38,8 @@ body {
   line-height: 1.6;
   color: var(--ink);
   background:
-    radial-gradient(ellipse at 0% 0%, rgba(124, 47, 38, 0.05), transparent 42%),
-    radial-gradient(ellipse at 100% 0%, rgba(122, 91, 46, 0.05), transparent 36%),
+    radial-gradient(ellipse at 0% 0%, rgba(212, 137, 74, 0.09), transparent 42%),
+    radial-gradient(ellipse at 100% 0%, rgba(36, 92, 69, 0.06), transparent 38%),
     var(--paper);
 }
 
@@ -63,12 +67,12 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--oxblood);
+  outline: 2px solid var(--sage);
   outline-offset: 3px;
 }
 
 ::selection {
-  background: #e7cfc0;
+  background: #f3d7bc;
   color: var(--ink);
 }
 
@@ -108,8 +112,8 @@ a {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(243, 239, 230, 0.94);
-  border-top: 4px solid var(--oxblood);
+  background: rgba(251, 246, 240, 0.94);
+  border-top: 4px solid var(--apricot);
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(12px);
 }
@@ -138,7 +142,7 @@ a {
   place-items: center;
   width: 2.15rem;
   height: 2.15rem;
-  background: var(--ink);
+  background: var(--sage);
   color: var(--paper);
   font-family: var(--serif);
   font-weight: 560;
@@ -164,7 +168,7 @@ a {
 }
 
 .nav a:hover {
-  color: var(--oxblood);
+  color: var(--sage);
 }
 
 .hero {
@@ -191,7 +195,7 @@ a {
   align-items: baseline;
   gap: 0.7rem;
   margin: 0 0 0.85rem;
-  color: var(--oxblood);
+  color: var(--sage);
 }
 
 .eyebrow span {
@@ -230,7 +234,7 @@ a {
 }
 
 .where {
-  color: var(--oxblood);
+  color: var(--apricot-deep);
 }
 
 .bio {
@@ -241,7 +245,7 @@ a {
 }
 
 .bio a {
-  color: var(--oxblood);
+  color: var(--sage);
   font-weight: 650;
 }
 
@@ -264,12 +268,12 @@ a {
 }
 
 .button-primary {
-  background: var(--ink);
+  background: var(--sage);
   color: var(--paper);
 }
 
 .button-primary:hover {
-  background: var(--oxblood);
+  background: var(--sage-deep);
 }
 
 .button-secondary {
@@ -278,8 +282,8 @@ a {
 }
 
 .button-secondary:hover {
-  color: var(--oxblood);
-  box-shadow: inset 0 0 0 1.5px var(--oxblood);
+  color: var(--sage);
+  box-shadow: inset 0 0 0 1.5px var(--sage);
 }
 
 .credential {
@@ -304,7 +308,7 @@ a {
 
 .now-kicker {
   margin-bottom: 0.85rem;
-  color: var(--oxblood);
+  color: var(--sage);
 }
 
 .now ul {
@@ -372,6 +376,7 @@ a {
   line-height: 0.95;
   font-variant-numeric: lining-nums;
   white-space: nowrap;
+  color: var(--apricot-soft);
 }
 
 .stat-label {
@@ -416,7 +421,7 @@ a {
 
 .section-num {
   font-family: var(--serif);
-  color: var(--oxblood);
+  color: var(--sage);
   font-size: 1.25rem;
   font-weight: 520;
   padding-top: 0.45rem;
@@ -445,7 +450,7 @@ a {
 
 .work-org {
   margin: 0 0 0.4rem;
-  color: var(--oxblood);
+  color: var(--sage);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -489,7 +494,7 @@ a {
 .link-label,
 .episodes-label,
 .tool-label {
-  color: var(--oxblood);
+  color: var(--sage);
   margin: 0;
 }
 
@@ -501,7 +506,7 @@ a {
 }
 
 .text-link {
-  color: var(--oxblood);
+  color: var(--sage);
   font-weight: 650;
   text-underline-offset: 0.18em;
 }
@@ -534,12 +539,12 @@ a {
   aspect-ratio: 16 / 9;
   object-fit: contain;
   flex: 0 0 auto;
-  background: #c9b6e0;
+  background: #eadcce;
   border-radius: 2px;
 }
 
 .episode a:hover .ep-title {
-  color: var(--oxblood);
+  color: var(--sage);
 }
 
 .episode a:hover img {
@@ -611,7 +616,7 @@ a {
 
 .slot-kicker {
   display: block;
-  color: var(--oxblood);
+  color: var(--sage);
   margin-bottom: 0.25rem;
 }
 
@@ -644,8 +649,8 @@ a {
   gap: 0.2rem;
   margin: 1rem 0 0.9rem;
   padding: 0.8rem 0.9rem;
-  background: #f7f1e8;
-  border-left: 3px solid var(--oxblood);
+  background: #f4f7f4;
+  border-left: 3px solid var(--sage);
 }
 
 .license strong {
@@ -706,7 +711,7 @@ a {
   top: 0.35rem;
   width: 0.62rem;
   height: 0.62rem;
-  border: 2px solid var(--oxblood);
+  border: 2px solid var(--apricot);
   border-radius: 50%;
   background: var(--paper);
 }
@@ -733,7 +738,7 @@ a {
 .role-dates {
   font-size: 0.92rem;
   font-weight: 650;
-  color: var(--oxblood);
+  color: var(--sage);
 }
 
 .promotion {
@@ -833,7 +838,7 @@ a {
 }
 
 .contact-email:hover {
-  color: var(--oxblood);
+  color: var(--sage);
 }
 
 .contact-place {
