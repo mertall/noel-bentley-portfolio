@@ -3,7 +3,8 @@
  * Roles, dates, metrics, and tools come from her résumé.
  * Show links, episode URLs, and bylines come from the verified public pages.
  *
- * Our Underground Library is licensed. Do not add a link, embed, image, or still for it.
+ * Our Underground Library itself is licensed. Do not add the film, a link to it, or stills from it.
+ * The only exception on this page is the public “Taxes” marketing teaser Noël provided.
  * To publish any other sample, set `href` on that slot.
  */
 
@@ -12,6 +13,8 @@ export const profile = {
   positioning: "Program Leader, Community Producer & Content Strategist",
   location: "Chicago, IL",
   email: "n2b@ebadv.com",
+  linkedIn: "https://www.linkedin.com/in/no%C3%ABlbentley",
+  linkedInLabel: "linkedin.com/in/noëlbentley",
   education: {
     degree: "Bachelor of Arts in Journalism",
     school: "DePaul University",
@@ -104,13 +107,19 @@ export const cafe = {
       detail:
         "Send a few photos, or a link to an Instagram highlight. The pictures above are the public YouTube title cards.",
     },
-    {
-      id: "cafe-video",
-      ask: "Artist music video",
-      detail: "Send a public link to a music video you produced, when you have one to share.",
-    },
   ] satisfies SampleSlot[],
 };
+
+export const newMoon = {
+  title: "“New Moon” — 1-800-MIMIXDREAM",
+  meta: "Music video, produced by n2b productions",
+  stills: [
+    { src: "assets/new-moon-1.jpg", alt: "Still 1 from the New Moon music video" },
+    { src: "assets/new-moon-2.jpg", alt: "Still 2 from the New Moon music video" },
+    { src: "assets/new-moon-3.jpg", alt: "Still 3 from the New Moon music video" },
+    { src: "assets/new-moon-4.jpg", alt: "Still 4 from the New Moon music video" },
+  ],
+} as const;
 
 export const futureForward = {
   org: "DePaul University Career Center",
@@ -133,7 +142,8 @@ export const futureForward = {
 };
 
 /**
- * Organization links only. Our Underground Library must stay text — no URL, embed, or image.
+ * Organization links, plus the public “Taxes” marketing teaser.
+ * The licensed Our Underground Library film itself stays text — no link, embed, or still of that work.
  */
 export const reparations = {
   org: "Reparations Media NFP",
@@ -143,7 +153,14 @@ export const reparations = {
     "As Community Engagement Specialist & Producer, she coordinates events with 10+ community-based organizations, reaching residents from Evanston to Calumet Park, and leads hands-on journalism workshops for 20+ teens at 4 South Side youth organizations. Digital engagement grew 200% after she built social distribution strategies and a content tracking system for film screenings, educational animations, and podcasts.",
   licensedWork: {
     name: "Our Underground Library",
-    note: "Licensed educational animation and music video. Media is restricted by license and is not shown here.",
+    note: "Licensed educational animation and music video. The licensed work itself is not shown here.",
+  },
+  teaser: {
+    kicker: "Public marketing teaser",
+    title: "“Taxes”",
+    video: "assets/taxes-teaser.mp4",
+    poster: "assets/taxes-poster.jpg",
+    note: "A public marketing teaser for Our Underground Library. The licensed film itself is not embedded here.",
   },
   links: [
     { label: "reparationsmedia.org", href: "https://www.reparationsmedia.org/" },
@@ -246,7 +263,7 @@ export const roles: Role[] = [
       "Coordinates community events with 10+ community-based organizations, reaching residents from Evanston to Calumet Park.",
       "Designs curriculum and leads hands-on journalism workshops for 20+ teens at 4 South Side youth organizations, guiding storytelling from brainstorm through final product.",
       "Achieved 200% growth in digital engagement by developing social media distribution strategies through a content tracking system for film screenings, educational animations, and podcasts.",
-      "Leads Our Underground Library, a licensed educational animation and music video. The media is restricted by license and is not shown here.",
+      "Leads Our Underground Library, a licensed educational animation and music video. The licensed work itself is not shown here.",
     ],
   },
   {
@@ -335,9 +352,3 @@ export const toolGroups = [
     ],
   },
 ] as const;
-
-export const linkedInSlot: SampleSlot = {
-  id: "linkedin",
-  ask: "LinkedIn profile",
-  detail: "Send the public profile URL and it will replace this slot.",
-};

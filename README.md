@@ -29,13 +29,17 @@ npm run preview
 
 Open slots are marked **Add link / sample**. When Noël sends a URL, set `href` on that slot in `src/content.ts`. The slot becomes a link. Leave `href` unset until then.
 
+Already filled from Noël’s first batch:
+
+- LinkedIn: `linkedin.com/in/noëlbentley`
+- “New Moon” — 1-800-MIMIXDREAM stills in `public/assets/`
+- The public “Taxes” marketing teaser in `public/assets/`
+
 Still open:
 
-- LinkedIn profile URL
 - A Future Forward Rise360 or Coursera module
 - A Future Forward curriculum or writing sample
 - Café con Soul Instagram or behind-the-scenes stills
-- An artist music video from n2b productions
 - Reparations Media workshop, community-event, or social-growth photos
 - A Demo Duck writing sample and a social video
 
@@ -43,4 +47,4 @@ The résumé lists two earlier DePaul titles — Early Engagement Coordinator, a
 
 ## Do not add Our Underground Library media
 
-Our Underground Library is licensed work. The page mentions it in text only. Do not add a link, embed, video, screenshot, or still for that project. Workshop photos and other Reparations Media samples are fine in the labeled slot.
+Our Underground Library itself is licensed work. The page mentions that film in text only. Do not add a link, embed, video, screenshot, or still of the licensed film. The only media exception is the public “Taxes” marketing teaser Noël provided (`taxes-teaser.mp4` and `taxes-poster.jpg`). Workshop photos and other Reparations Media samples are fine in the labeled slot.

@@ -3,7 +3,7 @@ import {
   demoDuck,
   futureForward,
   highlights,
-  linkedInSlot,
+  newMoon,
   practices,
   profile,
   reparations,
@@ -234,47 +234,79 @@ export default function App() {
                 ))}
               </ul>
               <p className="caption">Title cards published on the Café con Soul YouTube channel.</p>
-              <div className="slots two">
+
+              <div className="music-video">
+                <p className="link-label">Artist music video</p>
+                <h4>{newMoon.title}</h4>
+                <p className="work-meta">{newMoon.meta}</p>
+                <ul className="stills">
+                  {newMoon.stills.map((still) => (
+                    <li key={still.src}>
+                      <img src={asset(still.src)} alt={still.alt} width={240} height={320} />
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="slots">
                 {cafe.samples.map((slot) => (
                   <SampleSlotView key={slot.id} slot={slot} />
                 ))}
               </div>
             </article>
 
-            <div className="work-grid">
-              <article className="work-card">
+            <article className="work-card band">
+              <div>
                 <p className="work-org">{futureForward.org}</p>
                 <h3>{futureForward.title}</h3>
                 <p className="work-meta">{futureForward.meta}</p>
+              </div>
+              <div>
                 <p>{futureForward.summary}</p>
-                <div className="slots">
+                <div className="slots two">
                   {futureForward.samples.map((slot) => (
                     <SampleSlotView key={slot.id} slot={slot} />
                   ))}
                 </div>
-              </article>
+              </div>
+            </article>
 
-              <article className="work-card">
-                <p className="work-org">{reparations.org}</p>
-                <h3>{reparations.title}</h3>
-                <p className="work-meta">{reparations.meta}</p>
-                <p>{reparations.summary}</p>
-                <LicenseNote name={reparations.licensedWork.name} note={reparations.licensedWork.note} />
-                <p className="link-label">Organization</p>
-                <div className="link-row">
-                  {reparations.links.map((link) => (
-                    <ExternalLink key={link.href} href={link.href}>
-                      {link.label}
-                    </ExternalLink>
-                  ))}
-                </div>
-                <div className="slots">
-                  {reparations.samples.map((slot) => (
-                    <SampleSlotView key={slot.id} slot={slot} />
-                  ))}
-                </div>
-              </article>
-            </div>
+            <article className="work-card reparations-card">
+              <p className="work-org">{reparations.org}</p>
+              <h3>{reparations.title}</h3>
+              <p className="work-meta">{reparations.meta}</p>
+              <p>{reparations.summary}</p>
+              <LicenseNote name={reparations.licensedWork.name} note={reparations.licensedWork.note} />
+              <figure className="teaser">
+                <figcaption>
+                  <span className="link-label">{reparations.teaser.kicker}</span>
+                  <strong>{reparations.teaser.title}</strong>
+                  <span>{reparations.teaser.note}</span>
+                </figcaption>
+                <video
+                  controls
+                  muted
+                  playsInline
+                  preload="metadata"
+                  poster={asset(reparations.teaser.poster)}
+                >
+                  <source src={asset(reparations.teaser.video)} type="video/mp4" />
+                </video>
+              </figure>
+              <p className="link-label">Organization</p>
+              <div className="link-row">
+                {reparations.links.map((link) => (
+                  <ExternalLink key={link.href} href={link.href}>
+                    {link.label}
+                  </ExternalLink>
+                ))}
+              </div>
+              <div className="slots">
+                {reparations.samples.map((slot) => (
+                  <SampleSlotView key={slot.id} slot={slot} />
+                ))}
+              </div>
+            </article>
 
             <article className="work-card band">
               <div>
@@ -405,7 +437,10 @@ export default function App() {
                 </a>
                 <p className="contact-place">{profile.location}</p>
               </div>
-              <SampleSlotView slot={linkedInSlot} />
+              <div className="contact-linkedin">
+                <p className="link-label">LinkedIn</p>
+                <ExternalLink href={profile.linkedIn}>{profile.linkedInLabel}</ExternalLink>
+              </div>
             </div>
           </div>
         </section>
