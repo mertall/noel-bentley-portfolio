@@ -268,6 +268,30 @@ export default function App() {
                     <SampleSlotView key={slot.id} slot={slot} />
                   ))}
                 </div>
+                <div className="event-clips">
+                  <p className="link-label">{futureForward.eventClips.label}</p>
+                  <ul className="clip-grid">
+                    {futureForward.eventClips.clips.map((clip) => (
+                      <li key={clip.src}>
+                        <figure>
+                          <video
+                            controls
+                            muted
+                            playsInline
+                            preload="metadata"
+                            poster={asset(clip.poster)}
+                            width={720}
+                            height={1280}
+                            aria-label={clip.label}
+                          >
+                            <source src={asset(clip.src)} type="video/mp4" />
+                          </video>
+                          <figcaption>{clip.caption}</figcaption>
+                        </figure>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             </article>
 
@@ -301,11 +325,16 @@ export default function App() {
                   </ExternalLink>
                 ))}
               </div>
-              <div className="slots">
-                {reparations.samples.map((slot) => (
-                  <SampleSlotView key={slot.id} slot={slot} />
-                ))}
-              </div>
+              <figure className="screening-photos">
+                <ul className="photo-strip">
+                  {reparations.screeningPhotos.photos.map((photo) => (
+                    <li key={photo.src}>
+                      <img src={asset(photo.src)} alt={photo.alt} width={320} height={240} loading="lazy" />
+                    </li>
+                  ))}
+                </ul>
+                <figcaption>{reparations.screeningPhotos.caption}</figcaption>
+              </figure>
             </article>
 
             <article className="work-card band">

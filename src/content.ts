@@ -139,6 +139,23 @@ export const futureForward = {
       detail: "A module outline, assignment, or learning-outcome map you are comfortable publishing.",
     },
   ] satisfies SampleSlot[],
+  eventClips: {
+    label: "Student event clips",
+    clips: [
+      {
+        src: "assets/depaul-event-1.mp4",
+        poster: "assets/depaul-event-1-poster.jpg",
+        caption: "DePaul student event, clip 1",
+        label: "DePaul student event clip 1",
+      },
+      {
+        src: "assets/depaul-event-2.mp4",
+        poster: "assets/depaul-event-2-poster.jpg",
+        caption: "DePaul student event, clip 2",
+        label: "DePaul student event clip 2",
+      },
+    ],
+  },
 };
 
 /**
@@ -166,14 +183,23 @@ export const reparations = {
     { label: "reparationsmedia.org", href: "https://www.reparationsmedia.org/" },
     { label: "YouTube channel", href: "https://www.youtube.com/@reparationsmedia" },
   ],
-  samples: [
-    {
-      id: "rm-photos",
-      ask: "Workshop or community photos",
-      detail:
-        "Send photos from a workshop or community event, or a public post about the distribution work. Our Underground Library footage and stills cannot be added here.",
-    },
-  ] satisfies SampleSlot[],
+  screeningPhotos: {
+    caption: "Reparations Media community screening, October 2026.",
+    photos: [
+      {
+        src: "assets/reparations-screening-1.jpg",
+        alt: "Panelists seated on stage during a post-screening discussion, with a survey QR code on the screen behind them",
+      },
+      {
+        src: "assets/reparations-screening-2.jpg",
+        alt: "A speaker standing on stage beside seated panelists, seen from the audience",
+      },
+      {
+        src: "assets/reparations-screening-3.jpg",
+        alt: "An audience member photographing the panel on stage",
+      },
+    ],
+  },
 };
 
 export const demoDuck = {
